@@ -9,6 +9,12 @@ app.add_middleware(
     allow_headers=["Content-Type"],
 )
 
+@app.get("/")
+def root():
+    return {
+        "status" : "success",
+         "message": "Project2 FastAPI Server is running"
+    }
 
 @app.post("/calculate")
 def calculate(a=Body(), op=Body(), b=Body()):

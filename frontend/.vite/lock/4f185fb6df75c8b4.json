@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "D:/dev/Project2/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 12760,
+  "startTime": "win32:639317950487935295",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5173/"
+    ],
+    "network": []
+  }
+}
